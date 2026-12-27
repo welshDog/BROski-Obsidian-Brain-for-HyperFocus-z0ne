@@ -7,7 +7,7 @@
     "updated": "2026-12-27",
     "tool": "brain-graph-analysis (AST + static import trace)",
     "root": "BROski-Obsidian-Brain-for-HyperFocus-z0ne",
-    "total_nodes": 405,
+    "total_nodes": 406,
     "total_edges": 484,
     "layers": [
       "code",
@@ -16,9 +16,9 @@
       "skills",
       "communities"
     ],
-    "notes_scanned": 241,
+    "notes_scanned": 242,
     "skills_indexed": 123,
-    "communities_count": 251,
+    "communities_count": 252,
     "community_algo": "greedy-modularity"
   },
   "nodes": [
@@ -31,7 +31,7 @@
       "status": "live",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.008811
+      "centrality_global": 0.008804
     },
     {
       "id": "analytics_engine",
@@ -42,7 +42,7 @@
       "status": "live",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.006556
+      "centrality_global": 0.006552
     },
     {
       "id": "mcp_bridge",
@@ -53,7 +53,7 @@
       "status": "live",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.008622
+      "centrality_global": 0.008615
     },
     {
       "id": "focus_tracker",
@@ -64,7 +64,7 @@
       "status": "live",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.011536
+      "centrality_global": 0.011528
     },
     {
       "id": "morning_briefing_ai",
@@ -75,7 +75,7 @@
       "status": "live",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.010544
+      "centrality_global": 0.010536
     },
     {
       "id": "difficulty_dial",
@@ -86,7 +86,7 @@
       "status": "live",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.001571
+      "centrality_global": 0.00157
     },
     {
       "id": "constellation_builder",
@@ -97,7 +97,7 @@
       "status": "live",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.002592
+      "centrality_global": 0.00259
     },
     {
       "id": "hyper_split",
@@ -108,7 +108,7 @@
       "status": "no-tests",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.00624
+      "centrality_global": 0.006235
     },
     {
       "id": "ai_distraction_filter",
@@ -119,7 +119,7 @@
       "status": "no-tests",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.004596
+      "centrality_global": 0.004592
     },
     {
       "id": "session_snapshot",
@@ -130,7 +130,7 @@
       "status": "no-tests",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.005253
+      "centrality_global": 0.005249
     },
     {
       "id": "gamification_summary",
@@ -141,7 +141,7 @@
       "status": "has-tests",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.003377
+      "centrality_global": 0.003374
     },
     {
       "id": "events_feed",
@@ -152,7 +152,7 @@
       "status": "has-tests",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.002356
+      "centrality_global": 0.002354
     },
     {
       "id": "github_webhook_server",
@@ -163,7 +163,7 @@
       "status": "orphan",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.004754
+      "centrality_global": 0.004751
     },
     {
       "id": "agent_hyper_brain_core",
@@ -174,7 +174,7 @@
       "status": "live",
       "community": "agent_hyper_brain_core",
       "community_label": "dev skills",
-      "centrality_global": 0.001613
+      "centrality_global": 0.001612
     },
     {
       "id": "agent_mcp_bridge",
@@ -283,7 +283,7 @@
       "status": "live",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.003604
+      "centrality_global": 0.003601
     },
     {
       "id": "note:02-counter-audit-what-runs-2026-09-01",
@@ -353,7 +353,7 @@
       "status": "live",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.004201
+      "centrality_global": 0.004198
     },
     {
       "id": "note:2026-05-08",
@@ -363,7 +363,7 @@
       "status": "live",
       "community": "note:2026-05-08",
       "community_label": "note:HyperCode-V2.4 cluster",
-      "centrality_global": 0.00266
+      "centrality_global": 0.002658
     },
     {
       "id": "note:2026-05-31",
@@ -373,7 +373,7 @@
       "status": "live",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.003803
+      "centrality_global": 0.0038
     },
     {
       "id": "note:2026-09-06",
@@ -383,7 +383,7 @@
       "status": "live",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.003803
+      "centrality_global": 0.0038
     },
     {
       "id": "note:AIFS_ROAST_AUDIT_2026-06-03",
@@ -413,7 +413,7 @@
       "status": "live",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.00378
+      "centrality_global": 0.003778
     },
     {
       "id": "note:Agent Wishlists (Index)",
@@ -453,7 +453,7 @@
       "status": "live",
       "community": "note:2026-05-08",
       "community_label": "note:HyperCode-V2.4 cluster",
-      "centrality_global": 0.006742
+      "centrality_global": 0.006737
     },
     {
       "id": "note:BROskiPets-2026-05-07",
@@ -463,7 +463,7 @@
       "status": "live",
       "community": "note:BROskiPets-2026-05-07",
       "community_label": "note:BROskiPets-2026-05-07 cluster",
-      "centrality_global": 0.007292
+      "centrality_global": 0.007286
     },
     {
       "id": "note:BROskiPets-AutoBuilder",
@@ -473,7 +473,7 @@
       "status": "live",
       "community": "note:BROskiPets-2026-05-07",
       "community_label": "note:BROskiPets-2026-05-07 cluster",
-      "centrality_global": 0.003848
+      "centrality_global": 0.003846
     },
     {
       "id": "note:Brain-Constellation",
@@ -483,7 +483,7 @@
       "status": "live",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.011074
+      "centrality_global": 0.011066
     },
     {
       "id": "note:Brain-Constellation-Live",
@@ -493,7 +493,7 @@
       "status": "live",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.014502
+      "centrality_global": 0.014491
     },
     {
       "id": "note:Brain-Dump",
@@ -513,7 +513,7 @@
       "status": "live",
       "community": "note:2026-05-08",
       "community_label": "note:HyperCode-V2.4 cluster",
-      "centrality_global": 0.005783
+      "centrality_global": 0.005779
     },
     {
       "id": "note:Briefing_2026-07-12",
@@ -523,7 +523,7 @@
       "status": "live",
       "community": "note:2026-05-08",
       "community_label": "note:HyperCode-V2.4 cluster",
-      "centrality_global": 0.005783
+      "centrality_global": 0.005779
     },
     {
       "id": "note:CHANGELOG.ai",
@@ -543,7 +543,7 @@
       "status": "live",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.001564
+      "centrality_global": 0.001563
     },
     {
       "id": "note:DECISIONS",
@@ -573,7 +573,7 @@
       "status": "live",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.013307
+      "centrality_global": 0.013297
     },
     {
       "id": "note:Decision Log",
@@ -583,7 +583,7 @@
       "status": "live",
       "community": "note:CLAUDE.md",
       "community_label": "Hub",
-      "centrality_global": 0.010032
+      "centrality_global": 0.010025
     },
     {
       "id": "note:DevOps-Runbook",
@@ -593,7 +593,7 @@
       "status": "live",
       "community": "note:2026-05-08",
       "community_label": "note:HyperCode-V2.4 cluster",
-      "centrality_global": 0.002757
+      "centrality_global": 0.002755
     },
     {
       "id": "note:FUTURE_STACK_DISCOVERY_2026-06-03",
@@ -613,7 +613,7 @@
       "status": "live",
       "community": "note:2026-05-08",
       "community_label": "note:HyperCode-V2.4 cluster",
-      "centrality_global": 0.002716
+      "centrality_global": 0.002714
     },
     {
       "id": "note:Focus Metrics Dashboard",
@@ -623,7 +623,7 @@
       "status": "live",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.00345
+      "centrality_global": 0.003447
     },
     {
       "id": "note:Focus-Command-Center",
@@ -633,7 +633,7 @@
       "status": "live",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.011199
+      "centrality_global": 0.011191
     },
     {
       "id": "note:Focus-Session",
@@ -643,7 +643,7 @@
       "status": "live",
       "community": "note:Analytics",
       "community_label": "99-Templates",
-      "centrality_global": 0.005105
+      "centrality_global": 0.005101
     },
     {
       "id": "note:HYPER-TRAE-SKILLS",
@@ -793,7 +793,7 @@
       "status": "live",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.004545
+      "centrality_global": 0.004542
     },
     {
       "id": "note:HYPERAGENT_LOOP_2026-06-19T09-16-24Z",
@@ -803,7 +803,7 @@
       "status": "live",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.004545
+      "centrality_global": 0.004542
     },
     {
       "id": "note:HYPERAGENT_LOOP_2026-06-19T12-59-59Z",
@@ -813,7 +813,7 @@
       "status": "live",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.004308
+      "centrality_global": 0.004305
     },
     {
       "id": "note:HYPERAGENT_LOOP_2026-07-12T21-51-21Z",
@@ -2226,6 +2226,16 @@
       "centrality_global": 0.000749
     },
     {
+      "id": "note:HYPERAGENT_LOOP_2026-12-27T19-01-45Z",
+      "layer": "note",
+      "path": "05-Focus-Sessions/HYPERAGENT_LOOP_2026-12-27T19-01-45Z.md",
+      "centrality": 0,
+      "status": "live",
+      "community": "note:HYPERAGENT_LOOP_2026-12-27T19-01-45Z",
+      "community_label": "05-Focus-Sessions",
+      "centrality_global": 0.000749
+    },
+    {
       "id": "note:Health-Dashboard",
       "layer": "note",
       "path": "02-Areas/Health/Health-Dashboard.md",
@@ -2233,7 +2243,7 @@
       "status": "live",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.00577
+      "centrality_global": 0.005766
     },
     {
       "id": "note:Hyper-Vibe-Course",
@@ -2243,7 +2253,7 @@
       "status": "live",
       "community": "note:2026-05-08",
       "community_label": "note:HyperCode-V2.4 cluster",
-      "centrality_global": 0.006742
+      "centrality_global": 0.006737
     },
     {
       "id": "note:HyperAgent-SDK",
@@ -2253,7 +2263,7 @@
       "status": "live",
       "community": "note:2026-05-08",
       "community_label": "note:HyperCode-V2.4 cluster",
-      "centrality_global": 0.004657
+      "centrality_global": 0.004653
     },
     {
       "id": "note:HyperCode-V2.4",
@@ -2263,7 +2273,7 @@
       "status": "live",
       "community": "note:2026-05-08",
       "community_label": "note:HyperCode-V2.4 cluster",
-      "centrality_global": 0.009219
+      "centrality_global": 0.009212
     },
     {
       "id": "note:HyperSplit-Session",
@@ -2273,7 +2283,7 @@
       "status": "live",
       "community": "note:Analytics",
       "community_label": "99-Templates",
-      "centrality_global": 0.003508
+      "centrality_global": 0.003505
     },
     {
       "id": "note:HyperSplit_Get_first_paying_student_20260507",
@@ -2353,7 +2363,7 @@
       "status": "live",
       "community": "note:2026-05-08",
       "community_label": "note:HyperCode-V2.4 cluster",
-      "centrality_global": 0.005657
+      "centrality_global": 0.005653
     },
     {
       "id": "note:Morning-Briefing",
@@ -2363,7 +2373,7 @@
       "status": "live",
       "community": "note:2026-05-08",
       "community_label": "note:HyperCode-V2.4 cluster",
-      "centrality_global": 0.001729
+      "centrality_global": 0.001728
     },
     {
       "id": "note:NEXTSESSIONHANDOVER_2026-06-04",
@@ -2433,7 +2443,7 @@
       "status": "live",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.003169
+      "centrality_global": 0.003166
     },
     {
       "id": "note:NEXT_SESSION_HANDOVER_2026-08-31",
@@ -2513,7 +2523,7 @@
       "status": "live",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.001564
+      "centrality_global": 0.001563
     },
     {
       "id": "note:Project",
@@ -2553,7 +2563,7 @@
       "status": "live",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.001778
+      "centrality_global": 0.001776
     },
     {
       "id": "note:SYSTEM_STATUS",
@@ -2593,7 +2603,7 @@
       "status": "live",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.002356
+      "centrality_global": 0.002354
     },
     {
       "id": "note:Tag-Architecture",
@@ -2603,7 +2613,7 @@
       "status": "live",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.001778
+      "centrality_global": 0.001776
     },
     {
       "id": "note:Today Focus",
@@ -2613,7 +2623,7 @@
       "status": "live",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.004913
+      "centrality_global": 0.00491
     },
     {
       "id": "note:Tools Registry",
@@ -2623,7 +2633,7 @@
       "status": "live",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.006324
+      "centrality_global": 0.006319
     },
     {
       "id": "note:VIBE_COURSE_REVIEW_BRAIN",
@@ -2643,7 +2653,7 @@
       "status": "live",
       "community": "note:01-Projects",
       "community_label": "99-Templates",
-      "centrality_global": 0.007292
+      "centrality_global": 0.007286
     },
     {
       "id": "note:Wishlist - focus-tracker",
@@ -2653,7 +2663,7 @@
       "status": "live",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.001567
+      "centrality_global": 0.001565
     },
     {
       "id": "note:Wishlist - hyper-brain-core",
@@ -2663,7 +2673,7 @@
       "status": "live",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.001686
+      "centrality_global": 0.001684
     },
     {
       "id": "note:Wishlist - mcp-bridge",
@@ -2673,7 +2683,7 @@
       "status": "live",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.001564
+      "centrality_global": 0.001563
     },
     {
       "id": "note:Wishlist - morning-briefing",
@@ -2693,7 +2703,7 @@
       "status": "phantom",
       "community": "note:01-Projects",
       "community_label": "99-Templates",
-      "centrality_global": 0.003848
+      "centrality_global": 0.003846
     },
     {
       "id": "note:04-Archive",
@@ -2703,7 +2713,7 @@
       "status": "phantom",
       "community": "note:01-Projects",
       "community_label": "99-Templates",
-      "centrality_global": 0.003848
+      "centrality_global": 0.003846
     },
     {
       "id": "note:07-Streaks-Achievements",
@@ -2713,7 +2723,7 @@
       "status": "phantom",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.002216
+      "centrality_global": 0.002214
     },
     {
       "id": "note:Analytics",
@@ -2723,7 +2733,7 @@
       "status": "phantom",
       "community": "note:Analytics",
       "community_label": "99-Templates",
-      "centrality_global": 0.00441
+      "centrality_global": 0.004406
     },
     {
       "id": "note:BROskiPets-LLM-dNFT",
@@ -2733,7 +2743,7 @@
       "status": "phantom",
       "community": "note:BROskiPets-2026-05-07",
       "community_label": "note:BROskiPets-2026-05-07 cluster",
-      "centrality_global": 0.003848
+      "centrality_global": 0.003846
     },
     {
       "id": "note:CLAUDE.md",
@@ -2743,7 +2753,7 @@
       "status": "phantom",
       "community": "note:CLAUDE.md",
       "community_label": "Hub",
-      "centrality_global": 0.002455
+      "centrality_global": 0.002453
     },
     {
       "id": "note:NEXT_SESSION_HANDOVER_2026-05-27.md",
@@ -2753,7 +2763,7 @@
       "status": "phantom",
       "community": "note:CLAUDE.md",
       "community_label": "Hub",
-      "centrality_global": 0.002455
+      "centrality_global": 0.002453
     },
     {
       "id": "note:Snapshots",
@@ -2763,7 +2773,7 @@
       "status": "phantom",
       "community": "note:Analytics",
       "community_label": "99-Templates",
-      "centrality_global": 0.002919
+      "centrality_global": 0.002917
     },
     {
       "id": "note:WHATS_DONE.md",
@@ -2773,7 +2783,7 @@
       "status": "phantom",
       "community": "note:CLAUDE.md",
       "community_label": "Hub",
-      "centrality_global": 0.002455
+      "centrality_global": 0.002453
     },
     {
       "id": "note:cluster.json",
@@ -2783,7 +2793,7 @@
       "status": "phantom",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.001645
+      "centrality_global": 0.001644
     },
     {
       "id": "note:related note",
@@ -2793,7 +2803,7 @@
       "status": "phantom",
       "community": "note:CLAUDE.md",
       "community_label": "Hub",
-      "centrality_global": 0.002455
+      "centrality_global": 0.002453
     },
     {
       "id": "skill:DS-002",
@@ -2808,7 +2818,7 @@
       "status": "active",
       "community": "skill:DS-002",
       "community_label": "dev skills",
-      "centrality_global": 0.001481
+      "centrality_global": 0.001479
     },
     {
       "id": "skill:DS-009",
@@ -2823,7 +2833,7 @@
       "status": "active",
       "community": "skill:DS-002",
       "community_label": "dev skills",
-      "centrality_global": 0.002326
+      "centrality_global": 0.002324
     },
     {
       "id": "skill:DS-028",
@@ -2838,7 +2848,7 @@
       "status": "active",
       "community": "skill:DS-002",
       "community_label": "dev skills",
-      "centrality_global": 0.003279
+      "centrality_global": 0.003276
     },
     {
       "id": "skill:HS-007",
@@ -2853,7 +2863,7 @@
       "status": "active",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.008161
+      "centrality_global": 0.008155
     },
     {
       "id": "skill:HS-008",
@@ -2868,7 +2878,7 @@
       "status": "active",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.014596
+      "centrality_global": 0.014585
     },
     {
       "id": "skill:HS-010",
@@ -2883,7 +2893,7 @@
       "status": "active",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.003897
+      "centrality_global": 0.003894
     },
     {
       "id": "skill:HS-011",
@@ -2898,7 +2908,7 @@
       "status": "active",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.012489
+      "centrality_global": 0.012479
     },
     {
       "id": "skill:HS-012",
@@ -2913,7 +2923,7 @@
       "status": "active",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.006957
+      "centrality_global": 0.006952
     },
     {
       "id": "skill:HS-013",
@@ -2928,7 +2938,7 @@
       "status": "active",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.005912
+      "centrality_global": 0.005908
     },
     {
       "id": "skill:HS-014",
@@ -2958,7 +2968,7 @@
       "status": "active",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.005512
+      "centrality_global": 0.005508
     },
     {
       "id": "skill:HS-016",
@@ -2973,7 +2983,7 @@
       "status": "active",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.009595
+      "centrality_global": 0.009587
     },
     {
       "id": "skill:HS-017",
@@ -2988,7 +2998,7 @@
       "status": "active",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.006053
+      "centrality_global": 0.006048
     },
     {
       "id": "skill:HS-018",
@@ -3003,7 +3013,7 @@
       "status": "active",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.003686
+      "centrality_global": 0.003683
     },
     {
       "id": "skill:HS-019",
@@ -3018,7 +3028,7 @@
       "status": "active",
       "community": "skill:DS-002",
       "community_label": "dev skills",
-      "centrality_global": 0.020433
+      "centrality_global": 0.020418
     },
     {
       "id": "skill:HS-020",
@@ -3033,7 +3043,7 @@
       "status": "active",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.006061
+      "centrality_global": 0.006056
     },
     {
       "id": "skill:HS-021",
@@ -3048,7 +3058,7 @@
       "status": "active",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.005151
+      "centrality_global": 0.005147
     },
     {
       "id": "skill:HS-022",
@@ -3063,7 +3073,7 @@
       "status": "active",
       "community": "skill:DS-002",
       "community_label": "dev skills",
-      "centrality_global": 0.002312
+      "centrality_global": 0.00231
     },
     {
       "id": "skill:HS-023",
@@ -3108,7 +3118,7 @@
       "status": "active",
       "community": "skill:DS-002",
       "community_label": "dev skills",
-      "centrality_global": 0.001618
+      "centrality_global": 0.001617
     },
     {
       "id": "skill:HS-026",
@@ -3138,7 +3148,7 @@
       "status": "active",
       "community": "skill:DS-002",
       "community_label": "dev skills",
-      "centrality_global": 0.001618
+      "centrality_global": 0.001617
     },
     {
       "id": "skill:HS-028",
@@ -3153,7 +3163,7 @@
       "status": "active",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.002868
+      "centrality_global": 0.002866
     },
     {
       "id": "skill:HS-029",
@@ -3243,7 +3253,7 @@
       "status": "active",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.00484
+      "centrality_global": 0.004836
     },
     {
       "id": "skill:HS-035",
@@ -3258,7 +3268,7 @@
       "status": "active",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.001642
+      "centrality_global": 0.001641
     },
     {
       "id": "skill:HS-036",
@@ -3273,7 +3283,7 @@
       "status": "active",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.004961
+      "centrality_global": 0.004957
     },
     {
       "id": "skill:HS-037",
@@ -3303,7 +3313,7 @@
       "status": "active",
       "community": "skill:HS-038",
       "community_label": "agents skills",
-      "centrality_global": 0.004721
+      "centrality_global": 0.004717
     },
     {
       "id": "skill:HS-039",
@@ -3333,7 +3343,7 @@
       "status": "active",
       "community": "skill:DS-002",
       "community_label": "dev skills",
-      "centrality_global": 0.004452
+      "centrality_global": 0.004448
     },
     {
       "id": "skill:HS-041",
@@ -3348,7 +3358,7 @@
       "status": "active",
       "community": "skill:HS-038",
       "community_label": "agents skills",
-      "centrality_global": 0.005801
+      "centrality_global": 0.005797
     },
     {
       "id": "skill:HS-042",
@@ -3363,7 +3373,7 @@
       "status": "active",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.004208
+      "centrality_global": 0.004205
     },
     {
       "id": "skill:HS-043",
@@ -3378,7 +3388,7 @@
       "status": "active",
       "community": "skill:DS-002",
       "community_label": "dev skills",
-      "centrality_global": 0.005941
+      "centrality_global": 0.005936
     },
     {
       "id": "skill:HS-044",
@@ -3393,7 +3403,7 @@
       "status": "active",
       "community": "skill:DS-002",
       "community_label": "dev skills",
-      "centrality_global": 0.003626
+      "centrality_global": 0.003624
     },
     {
       "id": "skill:HS-045",
@@ -3408,7 +3418,7 @@
       "status": "active",
       "community": "skill:DS-002",
       "community_label": "dev skills",
-      "centrality_global": 0.004549
+      "centrality_global": 0.004545
     },
     {
       "id": "skill:HS-046",
@@ -3453,7 +3463,7 @@
       "status": "active",
       "community": "skill:HS-038",
       "community_label": "agents skills",
-      "centrality_global": 0.003312
+      "centrality_global": 0.00331
     },
     {
       "id": "skill:HS-052",
@@ -3588,7 +3598,7 @@
       "status": "active",
       "community": "agent_hyper_brain_core",
       "community_label": "dev skills",
-      "centrality_global": 0.010164
+      "centrality_global": 0.010156
     },
     {
       "id": "skill:HS-061",
@@ -3603,7 +3613,7 @@
       "status": "active",
       "community": "agent_hyper_brain_core",
       "community_label": "dev skills",
-      "centrality_global": 0.004483
+      "centrality_global": 0.00448
     },
     {
       "id": "skill:HS-062",
@@ -3618,7 +3628,7 @@
       "status": "active",
       "community": "agent_hyper_brain_core",
       "community_label": "dev skills",
-      "centrality_global": 0.003601
+      "centrality_global": 0.003599
     },
     {
       "id": "skill:HS-063",
@@ -3633,7 +3643,7 @@
       "status": "active",
       "community": "agent_hyper_brain_core",
       "community_label": "dev skills",
-      "centrality_global": 0.003654
+      "centrality_global": 0.003651
     },
     {
       "id": "skill:HS-064",
@@ -3648,7 +3658,7 @@
       "status": "active",
       "community": "agent_hyper_brain_core",
       "community_label": "dev skills",
-      "centrality_global": 0.003601
+      "centrality_global": 0.003599
     },
     {
       "id": "skill:HS-065",
@@ -3693,7 +3703,7 @@
       "status": "active",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.008471
+      "centrality_global": 0.008464
     },
     {
       "id": "skill:HS-069",
@@ -3708,7 +3718,7 @@
       "status": "active",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.003106
+      "centrality_global": 0.003104
     },
     {
       "id": "skill:HS-071",
@@ -3723,7 +3733,7 @@
       "status": "active",
       "community": "skill:DS-002",
       "community_label": "dev skills",
-      "centrality_global": 0.004656
+      "centrality_global": 0.004652
     },
     {
       "id": "skill:HS-072",
@@ -3738,7 +3748,7 @@
       "status": "active",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.003546
+      "centrality_global": 0.003544
     },
     {
       "id": "skill:HS-073",
@@ -3753,7 +3763,7 @@
       "status": "active",
       "community": "skill:HS-038",
       "community_label": "agents skills",
-      "centrality_global": 0.004994
+      "centrality_global": 0.00499
     },
     {
       "id": "skill:HS-074",
@@ -3768,7 +3778,7 @@
       "status": "active",
       "community": "skill:DS-002",
       "community_label": "dev skills",
-      "centrality_global": 0.001618
+      "centrality_global": 0.001617
     },
     {
       "id": "skill:HS-075",
@@ -3783,7 +3793,7 @@
       "status": "active",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.00485
+      "centrality_global": 0.004846
     },
     {
       "id": "skill:HS-076",
@@ -3813,7 +3823,7 @@
       "status": "active",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.007233
+      "centrality_global": 0.007228
     },
     {
       "id": "skill:HS-078",
@@ -3828,7 +3838,7 @@
       "status": "active",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.004287
+      "centrality_global": 0.004283
     },
     {
       "id": "skill:HS-079",
@@ -3843,7 +3853,7 @@
       "status": "active",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.006278
+      "centrality_global": 0.006273
     },
     {
       "id": "skill:HS-080",
@@ -3858,7 +3868,7 @@
       "status": "active",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.005053
+      "centrality_global": 0.005049
     },
     {
       "id": "skill:HS-081",
@@ -3873,7 +3883,7 @@
       "status": "active",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.002846
+      "centrality_global": 0.002844
     },
     {
       "id": "skill:HS-082",
@@ -3903,7 +3913,7 @@
       "status": "active",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.003622
+      "centrality_global": 0.003619
     },
     {
       "id": "skill:HS-084",
@@ -3933,7 +3943,7 @@
       "status": "active",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.003655
+      "centrality_global": 0.003652
     },
     {
       "id": "skill:HS-086",
@@ -3963,7 +3973,7 @@
       "status": "active",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.004822
+      "centrality_global": 0.004818
     },
     {
       "id": "skill:HS-088",
@@ -3978,7 +3988,7 @@
       "status": "active",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.005138
+      "centrality_global": 0.005134
     },
     {
       "id": "skill:HS-089",
@@ -3993,7 +4003,7 @@
       "status": "active",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.005886
+      "centrality_global": 0.005882
     },
     {
       "id": "skill:HS-090",
@@ -4008,7 +4018,7 @@
       "status": "active",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.002952
+      "centrality_global": 0.00295
     },
     {
       "id": "skill:HS-091",
@@ -4023,7 +4033,7 @@
       "status": "active",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.004265
+      "centrality_global": 0.004262
     },
     {
       "id": "skill:HS-092",
@@ -4038,7 +4048,7 @@
       "status": "active",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.002159
+      "centrality_global": 0.002157
     },
     {
       "id": "skill:HS-093",
@@ -4053,7 +4063,7 @@
       "status": "active",
       "community": "skill:DS-002",
       "community_label": "dev skills",
-      "centrality_global": 0.00905
+      "centrality_global": 0.009043
     },
     {
       "id": "skill:HS-094",
@@ -4083,7 +4093,7 @@
       "status": "active",
       "community": "skill:DS-002",
       "community_label": "dev skills",
-      "centrality_global": 0.001618
+      "centrality_global": 0.001617
     },
     {
       "id": "skill:HS-096",
@@ -4113,7 +4123,7 @@
       "status": "active",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.004436
+      "centrality_global": 0.004433
     },
     {
       "id": "skill:HS-098",
@@ -4128,7 +4138,7 @@
       "status": "active",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.005143
+      "centrality_global": 0.005139
     },
     {
       "id": "skill:HS-099",
@@ -4143,7 +4153,7 @@
       "status": "active",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.004539
+      "centrality_global": 0.004536
     },
     {
       "id": "skill:HS-100",
@@ -4158,7 +4168,7 @@
       "status": "active",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.006065
+      "centrality_global": 0.00606
     },
     {
       "id": "skill:HS-101",
@@ -4173,7 +4183,7 @@
       "status": "active",
       "community": "skill:DS-002",
       "community_label": "dev skills",
-      "centrality_global": 0.003194
+      "centrality_global": 0.003192
     },
     {
       "id": "skill:HS-102",
@@ -4188,7 +4198,7 @@
       "status": "active",
       "community": "skill:DS-002",
       "community_label": "dev skills",
-      "centrality_global": 0.001618
+      "centrality_global": 0.001617
     },
     {
       "id": "skill:HS-103",
@@ -4203,7 +4213,7 @@
       "status": "active",
       "community": "skill:DS-002",
       "community_label": "dev skills",
-      "centrality_global": 0.004622
+      "centrality_global": 0.004618
     },
     {
       "id": "skill:HS-104",
@@ -4218,7 +4228,7 @@
       "status": "active",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.004325
+      "centrality_global": 0.004322
     },
     {
       "id": "skill:HS-105",
@@ -4233,7 +4243,7 @@
       "status": "active",
       "community": "skill:DS-002",
       "community_label": "dev skills",
-      "centrality_global": 0.001618
+      "centrality_global": 0.001617
     },
     {
       "id": "skill:HS-106",
@@ -4248,7 +4258,7 @@
       "status": "active",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.002979
+      "centrality_global": 0.002977
     },
     {
       "id": "skill:HS-107",
@@ -4263,7 +4273,7 @@
       "status": "active",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.00418
+      "centrality_global": 0.004177
     },
     {
       "id": "skill:HS-108",
@@ -4293,7 +4303,7 @@
       "status": "active",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.001499
+      "centrality_global": 0.001498
     },
     {
       "id": "skill:HS-110",
@@ -4323,7 +4333,7 @@
       "status": "active",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.001435
+      "centrality_global": 0.001434
     },
     {
       "id": "skill:HS-112",
@@ -4368,7 +4378,7 @@
       "status": "active",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.004455
+      "centrality_global": 0.004452
     },
     {
       "id": "skill:HS-120",
@@ -4383,7 +4393,7 @@
       "status": "active",
       "community": "skill:DS-002",
       "community_label": "dev skills",
-      "centrality_global": 0.003626
+      "centrality_global": 0.003624
     },
     {
       "id": "skill:HS-121",
@@ -4398,7 +4408,7 @@
       "status": "active",
       "community": "skill:DS-002",
       "community_label": "dev skills",
-      "centrality_global": 0.003658
+      "centrality_global": 0.003655
     },
     {
       "id": "skill:HS-122",
@@ -4413,7 +4423,7 @@
       "status": "active",
       "community": "skill:HS-038",
       "community_label": "agents skills",
-      "centrality_global": 0.003312
+      "centrality_global": 0.00331
     },
     {
       "id": "skill:HS-123",
@@ -4428,7 +4438,7 @@
       "status": "active",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.004301
+      "centrality_global": 0.004297
     },
     {
       "id": "skill:HS-124",
@@ -4443,7 +4453,7 @@
       "status": "active",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.005842
+      "centrality_global": 0.005838
     },
     {
       "id": "skill:HS-125",
@@ -4458,7 +4468,7 @@
       "status": "active",
       "community": "ai_distraction_filter",
       "community_label": "agents skills",
-      "centrality_global": 0.005153
+      "centrality_global": 0.005149
     },
     {
       "id": "skill:HS-126",
@@ -4473,7 +4483,7 @@
       "status": "active",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.002818
+      "centrality_global": 0.002816
     },
     {
       "id": "skill:HS-127",
@@ -4488,7 +4498,7 @@
       "status": "active",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.005361
+      "centrality_global": 0.005357
     },
     {
       "id": "skill:HS-128",
@@ -4503,7 +4513,7 @@
       "status": "active",
       "community": "skill:HS-038",
       "community_label": "agents skills",
-      "centrality_global": 0.003217
+      "centrality_global": 0.003214
     },
     {
       "id": "skill:HS-129",
@@ -4518,7 +4528,7 @@
       "status": "active",
       "community": "skill:HS-038",
       "community_label": "agents skills",
-      "centrality_global": 0.005177
+      "centrality_global": 0.005173
     },
     {
       "id": "skill:HS-130",
@@ -4533,7 +4543,7 @@
       "status": "active",
       "community": "skill:HS-038",
       "community_label": "agents skills",
-      "centrality_global": 0.003217
+      "centrality_global": 0.003214
     },
     {
       "id": "skill:HS-131",
@@ -4548,7 +4558,7 @@
       "status": "active",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.004281
+      "centrality_global": 0.004278
     },
     {
       "id": "skill:HS-132",
@@ -4563,7 +4573,7 @@
       "status": "active",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.005361
+      "centrality_global": 0.005357
     },
     {
       "id": "skill:HS-133",
@@ -4578,7 +4588,7 @@
       "status": "active",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.003589
+      "centrality_global": 0.003586
     },
     {
       "id": "skill:HS-134",
@@ -4593,7 +4603,7 @@
       "status": "active",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.003589
+      "centrality_global": 0.003586
     },
     {
       "id": "skill:HS-135",
@@ -4608,7 +4618,7 @@
       "status": "active",
       "community": "agent_hyper_brain_core",
       "community_label": "dev skills",
-      "centrality_global": 0.004968
+      "centrality_global": 0.004964
     },
     {
       "id": "skill:HS-136",
@@ -4623,7 +4633,7 @@
       "status": "active",
       "community": "agent_hyper_brain_core",
       "community_label": "dev skills",
-      "centrality_global": 0.007509
+      "centrality_global": 0.007504
     },
     {
       "id": "skill:HS-137",
@@ -4638,7 +4648,7 @@
       "status": "active",
       "community": "agent_hyper_brain_core",
       "community_label": "dev skills",
-      "centrality_global": 0.004877
+      "centrality_global": 0.004874
     },
     {
       "id": "skill:HS-001",
@@ -4648,7 +4658,7 @@
       "status": "phantom",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.01288
+      "centrality_global": 0.01287
     },
     {
       "id": "skill:HS-002",
@@ -4658,7 +4668,7 @@
       "status": "phantom",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.016938
+      "centrality_global": 0.016925
     },
     {
       "id": "skill:HS-003",
@@ -4668,7 +4678,7 @@
       "status": "phantom",
       "community": "skill:DS-002",
       "community_label": "dev skills",
-      "centrality_global": 0.013761
+      "centrality_global": 0.013751
     },
     {
       "id": "skill:HS-004",
@@ -4678,7 +4688,7 @@
       "status": "phantom",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.006828
+      "centrality_global": 0.006823
     },
     {
       "id": "skill:HS-005",
@@ -4688,7 +4698,7 @@
       "status": "phantom",
       "community": "skill:DS-002",
       "community_label": "dev skills",
-      "centrality_global": 0.005968
+      "centrality_global": 0.005964
     },
     {
       "id": "skill:HS-006",
@@ -4698,7 +4708,7 @@
       "status": "phantom",
       "community": "skill:DS-002",
       "community_label": "dev skills",
-      "centrality_global": 0.004797
+      "centrality_global": 0.004793
     },
     {
       "id": "skill:HS-009",
@@ -4708,7 +4718,7 @@
       "status": "phantom",
       "community": "note:HYPERAGENT_LOOP_2026-06-19T09-15-52Z",
       "community_label": "05-Focus-Sessions",
-      "centrality_global": 0.007937
+      "centrality_global": 0.007931
     }
   ],
   "edges": [
